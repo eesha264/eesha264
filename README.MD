@@ -1,115 +1,55 @@
-<h1 align="center">Hey, I'm Eeshitha Gone 👋</h1>
+<h1 align="center">Eeshitha Gone</h1> <p align="center"> Frontend Engineer · Real-Time Web Apps · Data Science<br/> Hyderabad, India </p> <p align="center"> <a href="https://www.linkedin.com/in/eesha-gone"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="mailto:eeshagone45@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a> <a href="https://zync-meet.vercel.app/"><img src="https://img.shields.io/badge/Zync-Live-2563EB?style=flat-square" alt="Zync"/></a> <a href="https://quizwhiz-live.vercel.app/"><img src="https://img.shields.io/badge/QuizWhiz-Live-7C3AED?style=flat-square" alt="QuizWhiz"/></a> </p>
+About
 
-<p align="center">
-  ✨ Frontend Engineer • ⚡ Real-Time App Builder • 🧠 Data Science Undergrad • ☁️ Cloud Explorer
-</p>
+I'm a Data Science graduate (B.Tech, Sreenidhi Institute of Science and Technology, Class of 2026) who builds responsive, real-time web applications with a focus on frontend architecture.
 
-<p align="center">
-  I design clean interfaces and build real-time products that feel fast, intuitive, and scalable.
-</p>
+I care about:
 
----
+Interface clarity: fast, intuitive, uncluttered UX
+Real-time state sync: low-latency, consistent across clients
+Secure integrations: verified webhooks, server-side validation
+Scalable deployment: serverless and cloud-native where it fits
 
-## 💁‍♀️ About Me
+Frontend is my strength, and I enjoy designing full-stack systems where performance and security matter.
 
-I'm Eeshitha — a Data Science graduate at **Sreenidhi Institute of Science and Technology (Class of 2026)** based in Hyderabad 🇮🇳.
+Tech Stack
+Area	Tools
+Frontend	React, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS
+Backend	Node.js, Express, WebSockets, Firebase Cloud Functions
+Databases	MongoDB, Firestore, MySQL, PostgreSQL
+Cloud & Deploy	Firebase, Vercel, Netlify, Docker
+Languages	Python, Java, C, SQL
+Data / AI	LangChain, RAG pipelines, Hugging Face
+<p> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/> <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white"/> <img src="https://img.shields.io/badge/Firebase-039BE5?style=flat-square&logo=firebase&logoColor=white"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"/> </p>
+Featured Projects
+Zync: Real-Time Collaboration Platform
 
-I specialize in building responsive, real-time web applications with strong frontend architecture.  
-I care deeply about:
+Web + Desktop · Active development · Live · Repo
 
-- UI clarity & user experience  
-- Real-time state synchronization  
-- Secure backend integrations  
-- Scalable cloud deployments  
+A collaborative workspace that combines task management, structured workflows, and persistent real-time communication.
 
-While frontend is my strength, I enjoy architecting full-stack systems where performance, security, and real-time updates matter.
+Secure GitHub webhook verification using HMAC SHA-256
+Real-time updates over WebSockets
+Hybrid data layer: Firestore for high-frequency chat writes, MongoDB for metadata and workflow state
+Syncs code activity with project lifecycle states
+QuizWhiz: Real-Time Multiplayer Quiz Platform
 
----
+Functional · Live · Repo
 
-## 🛠 Tech Stack
+A multiplayer quiz system built for live events and classrooms.
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=firebase&logoColor=white)
-![Firestore](https://img.shields.io/badge/Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Cloud Functions](https://img.shields.io/badge/Cloud_Functions-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![WebSockets](https://img.shields.io/badge/WebSockets-000000?style=for-the-badge)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
----
-
-# 🚀 Featured Projects
-
----
-
-## ⚡ Zync — Real-Time Collaboration Platform  
-**Status:** Active Development (Web + Desktop)  
-
-🔗 Repo: https://github.com/eesha264/zync  
-🌐 Live: https://zync-meet.vercel.app/
-
-A collaborative workspace combining task management, structured workflows, and persistent real-time communication.
-
-### What Makes It Strong
-- 🔐 Secure GitHub webhook verification using **HMAC SHA-256**
-- ⚡ Real-time updates powered by WebSockets
-- 🧩 Hybrid database design:
-  - Firestore → high-frequency chat writes  
-  - MongoDB → structured metadata & workflow states
-- 🔄 Synchronizes code activity with project lifecycle states
-
-Built to balance frontend responsiveness with backend integrity.
-
----
-
-## 🎮 QuizWhiz — Real-Time Multiplayer Quiz Platform  
-**Status:** Functional  
-
-🔗 Repo: https://github.com/eesha264/QuizWhiz  
-🌐 Live: https://quizwhiz-live.vercel.app/
-
-An interactive multiplayer quiz system designed for live events and learning environments.
-
-### Engineering Highlights
-- ⚙️ Serverless scoring logic via Firebase Cloud Functions
-- 🔄 Firestore snapshot listeners for low-latency sync
-- 🛡️ Backend-validated scoring to prevent manipulation
-- ⚡ Real-time leaderboard updates across all players
-
-Focused on speed, fairness, and seamless UX.
-
----
-
-## 🌩 Leadership & Community
-
-### Publicity Head — Cloud Community Club  
-Leading digital outreach, event branding, and community engagement.
-
-### Organizer — AI Hack Day (Swecha x IIIT-Hyderabad)  
-Supported coordination and execution of a large-scale AI hackathon.
-
----
-
-## 📬 Let's Connect
-
-- 📫 Email: eeshagone45@gmail.com  
-- 💼 LinkedIn: www.linkedin.com/in/eesha-gone 
-- 💻 GitHub: https://github.com/eesha264  
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=eesha264&label=Profile%20Views&color=blueviolet&style=flat" />
-</p>
-
----
-
-> “Design beautifully. Engineer responsibly. Ship confidently.”
+Serverless scoring with Firebase Cloud Functions
+Low-latency sync via Firestore snapshot listeners
+Backend-validated scoring to prevent client-side manipulation
+Real-time leaderboard across all players
+More Projects
+Project	Description	Stack
+Cogni	Conversational assistant for 300+ page PDFs with tables, images, and persistent memory	FastAPI, LangChain, Hugging Face, Chroma/FAISS, PostgreSQL, Docker
+Leadership & Community
+Publicity Head, Cloud Community Club (SNIST): leading digital outreach, event branding, and community engagement.
+Organizer, AI Hack Day (Swecha × IIIT-Hyderabad): supported coordination and execution of a large-scale AI hackathon.
+Get in Touch
+Email: eeshagone45@gmail.com
+LinkedIn: linkedin.com/in/eesha-gone
+GitHub: github.com/eesha264
+<p align="center"> <em>Design beautifully. Engineer responsibly. Ship confidently.</em> </p>
